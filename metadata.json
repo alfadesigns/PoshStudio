@@ -1,0 +1,5 @@
+{
+  "name": "Retail Intelligence Hub",
+  "description": "An advanced, real-time business intelligence dashboard that leverages the Gemini API to provide deep competitive insights. Features AI-generated reports, an interactive AI chat for data analysis, and an Apple-inspired, sleek user interface.",
+  "requestFramePermissions": []
+}
