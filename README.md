@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1BDihZF8ytmB-Fz1_9Hc_N_Mm3ElEgqL3
+View your app in AI Studio: [https://ai.studio/apps/drive/1BDihZF8ytmB-Fz1_9Hc_N_Mm3ElEgqL3](https://retail-intelligence-hub-539271551642.us-west1.run.app/)
 
 ## Run Locally
 
